@@ -16,6 +16,8 @@ Todo el stack (LLM, embeddings, base vectorial) corre en tu propio equipo con [O
 
 ## Capturas
 
+🎥 [Ver el video de la demo](https://youtube.com/shorts/ZvT97UK4b9k)
+
 ### Bot de Telegram
 
 <img src="docs/screenshots/04-telegram-conversacion-1.jpeg" width="260" alt="Conversación en Telegram — envíos" /> <img src="docs/screenshots/05-telegram-conversacion-2.jpeg" width="260" alt="Conversación en Telegram — seguimiento de pedido" /> <img src="docs/screenshots/08-telegram-conversacion-5.jpeg" width="260" alt="Conversación en Telegram — pagos" />
